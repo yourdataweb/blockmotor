@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blockmotor.vilanovailageltru.info/sitemap.xml
