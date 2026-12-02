@@ -83,7 +83,7 @@ const FALLBACK = {
     priceNowLabel: "Amb nosaltres",
     priceNow: "120 € l'any + IVA",
     priceNote: "",
-    priceEquiv: "Són 10 € al mes, tot inclòs.",
+    priceEquiv: "",
     until: "",
   },
   es: {
@@ -94,7 +94,7 @@ const FALLBACK = {
     priceNowLabel: "Con nosotros",
     priceNow: "120 € al año + IVA",
     priceNote: "",
-    priceEquiv: "Son 10 € al mes, todo incluido.",
+    priceEquiv: "",
     until: "",
   },
   en: {
@@ -105,7 +105,7 @@ const FALLBACK = {
     priceNowLabel: "With us",
     priceNow: "€120 a year + VAT",
     priceNote: "",
-    priceEquiv: "That's €10 a month, everything included.",
+    priceEquiv: "",
     until: "",
   },
 };
