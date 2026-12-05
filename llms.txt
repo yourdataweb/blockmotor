@@ -1,6 +1,6 @@
 # Block Motor
 
-> Taller a Carrer de Josep Pers i Ricart, 22, Vilanova i la Geltrú. Block Motor, amb atenció directa i telèfon de contacte.
+> Taller a Carrer de Josep Pers i Ricart, 22, , Vilanova i la Geltrú. Block Motor, amb atenció directa i telèfon de contacte.
 
 Taller · Vilanova i la Geltrú.
 
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://blockmotor.vilanovailageltru.info/) — default
-- [Español](https://blockmotor.vilanovailageltru.info/es/)
-- [English](https://blockmotor.vilanovailageltru.info/en/)
+- [Català](https://block-motor.vilanovailageltru.info/) — default
+- [Español](https://block-motor.vilanovailageltru.info/es/)
+- [English](https://block-motor.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://blockmotor.vilanovailageltru.info
-- Sitemap: https://blockmotor.vilanovailageltru.info/sitemap.xml
+- Home: https://block-motor.vilanovailageltru.info
+- Sitemap: https://block-motor.vilanovailageltru.info/sitemap.xml

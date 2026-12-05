@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://blockmotor.vilanovailageltru.info/sitemap.xml
+Sitemap: https://block-motor.vilanovailageltru.info/sitemap.xml
